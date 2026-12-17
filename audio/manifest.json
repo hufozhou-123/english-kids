@@ -1,0 +1,2439 @@
+{
+ "generated": "2026-12-17T03:56:36.966Z",
+ "lines": {
+  "garage-0": {
+   "id": "garage-0",
+   "kind": "line",
+   "file": "audio/garage-0.mp3",
+   "dur": 2.472,
+   "lead": 0.22,
+   "tail": 0.192,
+   "text": "Good morning! Time to wake up.",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.22,
+     "e": 0.487
+    },
+    {
+     "w": "morning!",
+     "s": 0.487,
+     "e": 0.931
+    },
+    {
+     "w": "Time",
+     "s": 0.931,
+     "e": 1.369
+    },
+    {
+     "w": "to",
+     "s": 1.369,
+     "e": 1.665
+    },
+    {
+     "w": "wake",
+     "s": 1.665,
+     "e": 2.028
+    },
+    {
+     "w": "up.",
+     "s": 2.028,
+     "e": 2.28
+    }
+   ]
+  },
+  "garage-1": {
+   "id": "garage-1",
+   "kind": "line",
+   "file": "audio/garage-1.mp3",
+   "dur": 2.64,
+   "lead": 0.29,
+   "tail": 0.29,
+   "text": "Beep beep! I am awake.",
+   "words": [
+    {
+     "w": "Beep",
+     "s": 0.29,
+     "e": 0.645
+    },
+    {
+     "w": "beep!",
+     "s": 0.645,
+     "e": 0.999
+    },
+    {
+     "w": "I",
+     "s": 0.999,
+     "e": 1.401
+    },
+    {
+     "w": "am",
+     "s": 1.401,
+     "e": 1.842
+    },
+    {
+     "w": "awake.",
+     "s": 1.842,
+     "e": 2.35
+    }
+   ]
+  },
+  "garage-2": {
+   "id": "garage-2",
+   "kind": "line",
+   "file": "audio/garage-2.mp3",
+   "dur": 2.04,
+   "lead": 0.24,
+   "tail": 0.22,
+   "text": "I have big strong arms.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.24,
+     "e": 0.5
+    },
+    {
+     "w": "have",
+     "s": 0.5,
+     "e": 0.829
+    },
+    {
+     "w": "big",
+     "s": 0.829,
+     "e": 1.027
+    },
+    {
+     "w": "strong",
+     "s": 1.027,
+     "e": 1.411
+    },
+    {
+     "w": "arms.",
+     "s": 1.411,
+     "e": 1.82
+    }
+   ]
+  },
+  "garage-3": {
+   "id": "garage-3",
+   "kind": "line",
+   "file": "audio/garage-3.mp3",
+   "dur": 1.92,
+   "lead": 0.2,
+   "tail": 0.15,
+   "text": "Let's transform now!",
+   "words": [
+    {
+     "w": "Let's",
+     "s": 0.2,
+     "e": 0.715
+    },
+    {
+     "w": "transform",
+     "s": 0.715,
+     "e": 1.408
+    },
+    {
+     "w": "now!",
+     "s": 1.408,
+     "e": 1.77
+    }
+   ]
+  },
+  "garage-4": {
+   "id": "garage-4",
+   "kind": "line",
+   "file": "audio/garage-4.mp3",
+   "dur": 2.808,
+   "lead": 0.22,
+   "tail": 0.268,
+   "text": "Wow! Wheels to hands!",
+   "words": [
+    {
+     "w": "Wow!",
+     "s": 0.22,
+     "e": 0.771
+    },
+    {
+     "w": "Wheels",
+     "s": 0.771,
+     "e": 1.468
+    },
+    {
+     "w": "to",
+     "s": 1.468,
+     "e": 1.862
+    },
+    {
+     "w": "hands!",
+     "s": 1.862,
+     "e": 2.54
+    }
+   ]
+  },
+  "garage-5": {
+   "id": "garage-5",
+   "kind": "line",
+   "file": "audio/garage-5.mp3",
+   "dur": 1.8,
+   "lead": 0.27,
+   "tail": 0.29,
+   "text": "I am ready to go.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.27,
+     "e": 0.51
+    },
+    {
+     "w": "am",
+     "s": 0.51,
+     "e": 0.773
+    },
+    {
+     "w": "ready",
+     "s": 0.773,
+     "e": 1.07
+    },
+    {
+     "w": "to",
+     "s": 1.07,
+     "e": 1.299
+    },
+    {
+     "w": "go.",
+     "s": 1.299,
+     "e": 1.51
+    }
+   ]
+  },
+  "garage-6": {
+   "id": "garage-6",
+   "kind": "line",
+   "file": "audio/garage-6.mp3",
+   "dur": 1.56,
+   "lead": 0.21,
+   "tail": 0.12,
+   "text": "Good morning, team!",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.21,
+     "e": 0.509
+    },
+    {
+     "w": "morning,",
+     "s": 0.509,
+     "e": 1.008
+    },
+    {
+     "w": "team!",
+     "s": 1.008,
+     "e": 1.44
+    }
+   ]
+  },
+  "kitchen-0": {
+   "id": "kitchen-0",
+   "kind": "line",
+   "file": "audio/kitchen-0.mp3",
+   "dur": 1.8,
+   "lead": 0.25,
+   "tail": 0.24,
+   "text": "Breakfast is ready!",
+   "words": [
+    {
+     "w": "Breakfast",
+     "s": 0.25,
+     "e": 0.838
+    },
+    {
+     "w": "is",
+     "s": 0.838,
+     "e": 1.152
+    },
+    {
+     "w": "ready!",
+     "s": 1.152,
+     "e": 1.56
+    }
+   ]
+  },
+  "kitchen-1": {
+   "id": "kitchen-1",
+   "kind": "line",
+   "file": "audio/kitchen-1.mp3",
+   "dur": 2.04,
+   "lead": 0.25,
+   "tail": 0.19,
+   "text": "I want some milk, please.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.25,
+     "e": 0.511
+    },
+    {
+     "w": "want",
+     "s": 0.511,
+     "e": 0.873
+    },
+    {
+     "w": "some",
+     "s": 0.873,
+     "e": 1.19
+    },
+    {
+     "w": "milk,",
+     "s": 1.19,
+     "e": 1.489
+    },
+    {
+     "w": "please.",
+     "s": 1.489,
+     "e": 1.85
+    }
+   ]
+  },
+  "kitchen-2": {
+   "id": "kitchen-2",
+   "kind": "line",
+   "file": "audio/kitchen-2.mp3",
+   "dur": 2.352,
+   "lead": 0.3,
+   "tail": 0.222,
+   "text": "Here you are. It is warm.",
+   "words": [
+    {
+     "w": "Here",
+     "s": 0.3,
+     "e": 0.585
+    },
+    {
+     "w": "you",
+     "s": 0.585,
+     "e": 0.884
+    },
+    {
+     "w": "are.",
+     "s": 0.884,
+     "e": 1.191
+    },
+    {
+     "w": "It",
+     "s": 1.191,
+     "e": 1.441
+    },
+    {
+     "w": "is",
+     "s": 1.441,
+     "e": 1.719
+    },
+    {
+     "w": "warm.",
+     "s": 1.719,
+     "e": 2.13
+    }
+   ]
+  },
+  "kitchen-3": {
+   "id": "kitchen-3",
+   "kind": "line",
+   "file": "audio/kitchen-3.mp3",
+   "dur": 2.352,
+   "lead": 0.23,
+   "tail": 0.182,
+   "text": "Mmm, it is yummy!",
+   "words": [
+    {
+     "w": "Mmm,",
+     "s": 0.23,
+     "e": 0.893
+    },
+    {
+     "w": "it",
+     "s": 0.893,
+     "e": 1.244
+    },
+    {
+     "w": "is",
+     "s": 1.244,
+     "e": 1.634
+    },
+    {
+     "w": "yummy!",
+     "s": 1.634,
+     "e": 2.17
+    }
+   ]
+  },
+  "kitchen-4": {
+   "id": "kitchen-4",
+   "kind": "line",
+   "file": "audio/kitchen-4.mp3",
+   "dur": 1.56,
+   "lead": 0.26,
+   "tail": 0.34,
+   "text": "Can I have an egg?",
+   "words": [
+    {
+     "w": "Can",
+     "s": 0.26,
+     "e": 0.464
+    },
+    {
+     "w": "I",
+     "s": 0.464,
+     "e": 0.638
+    },
+    {
+     "w": "have",
+     "s": 0.638,
+     "e": 0.858
+    },
+    {
+     "w": "an",
+     "s": 0.858,
+     "e": 1.062
+    },
+    {
+     "w": "egg?",
+     "s": 1.062,
+     "e": 1.22
+    }
+   ]
+  },
+  "kitchen-5": {
+   "id": "kitchen-5",
+   "kind": "line",
+   "file": "audio/kitchen-5.mp3",
+   "dur": 2.352,
+   "lead": 0.22,
+   "tail": 0.172,
+   "text": "Sure! Here is your egg.",
+   "words": [
+    {
+     "w": "Sure!",
+     "s": 0.22,
+     "e": 0.736
+    },
+    {
+     "w": "Here",
+     "s": 0.736,
+     "e": 1.095
+    },
+    {
+     "w": "is",
+     "s": 1.095,
+     "e": 1.445
+    },
+    {
+     "w": "your",
+     "s": 1.445,
+     "e": 1.848
+    },
+    {
+     "w": "egg.",
+     "s": 1.848,
+     "e": 2.18
+    }
+   ]
+  },
+  "kitchen-6": {
+   "id": "kitchen-6",
+   "kind": "line",
+   "file": "audio/kitchen-6.mp3",
+   "dur": 2.328,
+   "lead": 0.24,
+   "tail": 0.248,
+   "text": "Thank you. I am full.",
+   "words": [
+    {
+     "w": "Thank",
+     "s": 0.24,
+     "e": 0.572
+    },
+    {
+     "w": "you.",
+     "s": 0.572,
+     "e": 0.939
+    },
+    {
+     "w": "I",
+     "s": 0.939,
+     "e": 1.296
+    },
+    {
+     "w": "am",
+     "s": 1.296,
+     "e": 1.688
+    },
+    {
+     "w": "full.",
+     "s": 1.688,
+     "e": 2.08
+    }
+   ]
+  },
+  "rescue-0": {
+   "id": "rescue-0",
+   "kind": "line",
+   "file": "audio/rescue-0.mp3",
+   "dur": 3.36,
+   "lead": 0.26,
+   "tail": 0.25,
+   "text": "Pups, come here! I need you.",
+   "words": [
+    {
+     "w": "Pups,",
+     "s": 0.26,
+     "e": 0.824
+    },
+    {
+     "w": "come",
+     "s": 0.824,
+     "e": 1.325
+    },
+    {
+     "w": "here!",
+     "s": 1.325,
+     "e": 1.753
+    },
+    {
+     "w": "I",
+     "s": 1.753,
+     "e": 2.191
+    },
+    {
+     "w": "need",
+     "s": 2.191,
+     "e": 2.661
+    },
+    {
+     "w": "you.",
+     "s": 2.661,
+     "e": 3.11
+    }
+   ]
+  },
+  "rescue-1": {
+   "id": "rescue-1",
+   "kind": "line",
+   "file": "audio/rescue-1.mp3",
+   "dur": 2.88,
+   "lead": 0.23,
+   "tail": 0.18,
+   "text": "I am small, but I am fast.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.23,
+     "e": 0.544
+    },
+    {
+     "w": "am",
+     "s": 0.544,
+     "e": 0.889
+    },
+    {
+     "w": "small,",
+     "s": 0.889,
+     "e": 1.323
+    },
+    {
+     "w": "but",
+     "s": 1.323,
+     "e": 1.585
+    },
+    {
+     "w": "I",
+     "s": 1.585,
+     "e": 1.899
+    },
+    {
+     "w": "am",
+     "s": 1.899,
+     "e": 2.243
+    },
+    {
+     "w": "fast.",
+     "s": 2.243,
+     "e": 2.7
+    }
+   ]
+  },
+  "rescue-2": {
+   "id": "rescue-2",
+   "kind": "line",
+   "file": "audio/rescue-2.mp3",
+   "dur": 2.328,
+   "lead": 0.23,
+   "tail": 0.178,
+   "text": "I can help! Let's go!",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.23,
+     "e": 0.565
+    },
+    {
+     "w": "can",
+     "s": 0.565,
+     "e": 0.955
+    },
+    {
+     "w": "help!",
+     "s": 0.955,
+     "e": 1.345
+    },
+    {
+     "w": "Let's",
+     "s": 1.345,
+     "e": 1.855
+    },
+    {
+     "w": "go!",
+     "s": 1.855,
+     "e": 2.15
+    }
+   ]
+  },
+  "rescue-3": {
+   "id": "rescue-3",
+   "kind": "line",
+   "file": "audio/rescue-3.mp3",
+   "dur": 2.592,
+   "lead": 0.21,
+   "tail": 0.202,
+   "text": "Look! A cat is up there.",
+   "words": [
+    {
+     "w": "Look!",
+     "s": 0.21,
+     "e": 0.57
+    },
+    {
+     "w": "A",
+     "s": 0.57,
+     "e": 0.914
+    },
+    {
+     "w": "cat",
+     "s": 0.914,
+     "e": 1.326
+    },
+    {
+     "w": "is",
+     "s": 1.326,
+     "e": 1.669
+    },
+    {
+     "w": "up",
+     "s": 1.669,
+     "e": 1.961
+    },
+    {
+     "w": "there.",
+     "s": 1.961,
+     "e": 2.39
+    }
+   ]
+  },
+  "rescue-4": {
+   "id": "rescue-4",
+   "kind": "line",
+   "file": "audio/rescue-4.mp3",
+   "dur": 2.52,
+   "lead": 0.28,
+   "tail": 0.08,
+   "text": "Do not worry. I can help.",
+   "words": [
+    {
+     "w": "Do",
+     "s": 0.28,
+     "e": 0.551
+    },
+    {
+     "w": "not",
+     "s": 0.551,
+     "e": 0.99
+    },
+    {
+     "w": "worry.",
+     "s": 0.99,
+     "e": 1.415
+    },
+    {
+     "w": "I",
+     "s": 1.415,
+     "e": 1.722
+    },
+    {
+     "w": "can",
+     "s": 1.722,
+     "e": 2.081
+    },
+    {
+     "w": "help.",
+     "s": 2.081,
+     "e": 2.44
+    }
+   ]
+  },
+  "rescue-5": {
+   "id": "rescue-5",
+   "kind": "line",
+   "file": "audio/rescue-5.mp3",
+   "dur": 2.88,
+   "lead": 0.22,
+   "tail": 0.25,
+   "text": "I got it! It is safe now.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.22,
+     "e": 0.556
+    },
+    {
+     "w": "got",
+     "s": 0.556,
+     "e": 0.917
+    },
+    {
+     "w": "it!",
+     "s": 0.917,
+     "e": 1.205
+    },
+    {
+     "w": "It",
+     "s": 1.205,
+     "e": 1.493
+    },
+    {
+     "w": "is",
+     "s": 1.493,
+     "e": 1.813
+    },
+    {
+     "w": "safe",
+     "s": 1.813,
+     "e": 2.27
+    },
+    {
+     "w": "now.",
+     "s": 2.27,
+     "e": 2.63
+    }
+   ]
+  },
+  "rescue-6": {
+   "id": "rescue-6",
+   "kind": "line",
+   "file": "audio/rescue-6.mp3",
+   "dur": 1.68,
+   "lead": 0.26,
+   "tail": 0.16,
+   "text": "Good job, team!",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.26,
+     "e": 0.609
+    },
+    {
+     "w": "job,",
+     "s": 0.609,
+     "e": 1.016
+    },
+    {
+     "w": "team!",
+     "s": 1.016,
+     "e": 1.52
+    }
+   ]
+  },
+  "track-0": {
+   "id": "track-0",
+   "kind": "line",
+   "file": "audio/track-0.mp3",
+   "dur": 2.328,
+   "lead": 0.2,
+   "tail": 0.248,
+   "text": "Ready, set, go!",
+   "words": [
+    {
+     "w": "Ready,",
+     "s": 0.2,
+     "e": 0.903
+    },
+    {
+     "w": "set,",
+     "s": 0.903,
+     "e": 1.58
+    },
+    {
+     "w": "go!",
+     "s": 1.58,
+     "e": 2.08
+    }
+   ]
+  },
+  "track-1": {
+   "id": "track-1",
+   "kind": "line",
+   "file": "audio/track-1.mp3",
+   "dur": 2.112,
+   "lead": 0.29,
+   "tail": 0.222,
+   "text": "I am the fastest car.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.29,
+     "e": 0.56
+    },
+    {
+     "w": "am",
+     "s": 0.56,
+     "e": 0.855
+    },
+    {
+     "w": "the",
+     "s": 0.855,
+     "e": 1.106
+    },
+    {
+     "w": "fastest",
+     "s": 1.106,
+     "e": 1.582
+    },
+    {
+     "w": "car.",
+     "s": 1.582,
+     "e": 1.89
+    }
+   ]
+  },
+  "track-2": {
+   "id": "track-2",
+   "kind": "line",
+   "file": "audio/track-2.mp3",
+   "dur": 2.64,
+   "lead": 0.29,
+   "tail": 0.22,
+   "text": "I am strong, not fast.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.29,
+     "e": 0.62
+    },
+    {
+     "w": "am",
+     "s": 0.62,
+     "e": 0.982
+    },
+    {
+     "w": "strong,",
+     "s": 0.982,
+     "e": 1.469
+    },
+    {
+     "w": "not",
+     "s": 1.469,
+     "e": 1.941
+    },
+    {
+     "w": "fast.",
+     "s": 1.941,
+     "e": 2.42
+    }
+   ]
+  },
+  "track-3": {
+   "id": "track-3",
+   "kind": "line",
+   "file": "audio/track-3.mp3",
+   "dur": 3.168,
+   "lead": 0.34,
+   "tail": 0.268,
+   "text": "Transform! Wheels to hands!",
+   "words": [
+    {
+     "w": "Transform!",
+     "s": 0.34,
+     "e": 1.168
+    },
+    {
+     "w": "Wheels",
+     "s": 1.168,
+     "e": 1.851
+    },
+    {
+     "w": "to",
+     "s": 1.851,
+     "e": 2.236
+    },
+    {
+     "w": "hands!",
+     "s": 2.236,
+     "e": 2.9
+    }
+   ]
+  },
+  "track-4": {
+   "id": "track-4",
+   "kind": "line",
+   "file": "audio/track-4.mp3",
+   "dur": 2.808,
+   "lead": 0.22,
+   "tail": 0.208,
+   "text": "Wow! I can jump high!",
+   "words": [
+    {
+     "w": "Wow!",
+     "s": 0.22,
+     "e": 0.775
+    },
+    {
+     "w": "I",
+     "s": 0.775,
+     "e": 1.192
+    },
+    {
+     "w": "can",
+     "s": 1.192,
+     "e": 1.678
+    },
+    {
+     "w": "jump",
+     "s": 1.678,
+     "e": 2.134
+    },
+    {
+     "w": "high!",
+     "s": 2.134,
+     "e": 2.6
+    }
+   ]
+  },
+  "track-5": {
+   "id": "track-5",
+   "kind": "line",
+   "file": "audio/track-5.mp3",
+   "dur": 1.8,
+   "lead": 0.23,
+   "tail": 0.13,
+   "text": "I can push this rock.",
+   "words": [
+    {
+     "w": "I",
+     "s": 0.23,
+     "e": 0.492
+    },
+    {
+     "w": "can",
+     "s": 0.492,
+     "e": 0.797
+    },
+    {
+     "w": "push",
+     "s": 0.797,
+     "e": 1.103
+    },
+    {
+     "w": "this",
+     "s": 1.103,
+     "e": 1.377
+    },
+    {
+     "w": "rock.",
+     "s": 1.377,
+     "e": 1.67
+    }
+   ]
+  },
+  "track-6": {
+   "id": "track-6",
+   "kind": "line",
+   "file": "audio/track-6.mp3",
+   "dur": 1.872,
+   "lead": 0.3,
+   "tail": 0.302,
+   "text": "We are a good team.",
+   "words": [
+    {
+     "w": "We",
+     "s": 0.3,
+     "e": 0.586
+    },
+    {
+     "w": "are",
+     "s": 0.586,
+     "e": 0.838
+    },
+    {
+     "w": "a",
+     "s": 0.838,
+     "e": 1.067
+    },
+    {
+     "w": "good",
+     "s": 1.067,
+     "e": 1.273
+    },
+    {
+     "w": "team.",
+     "s": 1.273,
+     "e": 1.57
+    }
+   ]
+  },
+  "forest-0": {
+   "id": "forest-0",
+   "kind": "line",
+   "file": "audio/forest-0.mp3",
+   "dur": 2.088,
+   "lead": 0.21,
+   "tail": 0.178,
+   "text": "Look! A little bird.",
+   "words": [
+    {
+     "w": "Look!",
+     "s": 0.21,
+     "e": 0.598
+    },
+    {
+     "w": "A",
+     "s": 0.598,
+     "e": 0.968
+    },
+    {
+     "w": "little",
+     "s": 0.968,
+     "e": 1.457
+    },
+    {
+     "w": "bird.",
+     "s": 1.457,
+     "e": 1.91
+    }
+   ]
+  },
+  "forest-1": {
+   "id": "forest-1",
+   "kind": "line",
+   "file": "audio/forest-1.mp3",
+   "dur": 1.632,
+   "lead": 0.3,
+   "tail": 0.162,
+   "text": "Its wing is hurt.",
+   "words": [
+    {
+     "w": "Its",
+     "s": 0.3,
+     "e": 0.564
+    },
+    {
+     "w": "wing",
+     "s": 0.564,
+     "e": 0.924
+    },
+    {
+     "w": "is",
+     "s": 0.924,
+     "e": 1.164
+    },
+    {
+     "w": "hurt.",
+     "s": 1.164,
+     "e": 1.47
+    }
+   ]
+  },
+  "forest-2": {
+   "id": "forest-2",
+   "kind": "line",
+   "file": "audio/forest-2.mp3",
+   "dur": 2.4,
+   "lead": 0.21,
+   "tail": 0.24,
+   "text": "Do not cry, little bird.",
+   "words": [
+    {
+     "w": "Do",
+     "s": 0.21,
+     "e": 0.496
+    },
+    {
+     "w": "not",
+     "s": 0.496,
+     "e": 0.961
+    },
+    {
+     "w": "cry,",
+     "s": 0.961,
+     "e": 1.371
+    },
+    {
+     "w": "little",
+     "s": 1.371,
+     "e": 1.781
+    },
+    {
+     "w": "bird.",
+     "s": 1.781,
+     "e": 2.16
+    }
+   ]
+  },
+  "forest-3": {
+   "id": "forest-3",
+   "kind": "line",
+   "file": "audio/forest-3.mp3",
+   "dur": 1.512,
+   "lead": 0.22,
+   "tail": 0.172,
+   "text": "We can help you.",
+   "words": [
+    {
+     "w": "We",
+     "s": 0.22,
+     "e": 0.513
+    },
+    {
+     "w": "can",
+     "s": 0.513,
+     "e": 0.801
+    },
+    {
+     "w": "help",
+     "s": 0.801,
+     "e": 1.088
+    },
+    {
+     "w": "you.",
+     "s": 1.088,
+     "e": 1.34
+    }
+   ]
+  },
+  "forest-4": {
+   "id": "forest-4",
+   "kind": "line",
+   "file": "audio/forest-4.mp3",
+   "dur": 2.52,
+   "lead": 0.31,
+   "tail": 0.31,
+   "text": "Up we go, up we go.",
+   "words": [
+    {
+     "w": "Up",
+     "s": 0.31,
+     "e": 0.577
+    },
+    {
+     "w": "we",
+     "s": 0.577,
+     "e": 0.97
+    },
+    {
+     "w": "go,",
+     "s": 0.97,
+     "e": 1.26
+    },
+    {
+     "w": "up",
+     "s": 1.26,
+     "e": 1.527
+    },
+    {
+     "w": "we",
+     "s": 1.527,
+     "e": 1.92
+    },
+    {
+     "w": "go.",
+     "s": 1.92,
+     "e": 2.21
+    }
+   ]
+  },
+  "forest-5": {
+   "id": "forest-5",
+   "kind": "line",
+   "file": "audio/forest-5.mp3",
+   "dur": 1.752,
+   "lead": 0.3,
+   "tail": 0.302,
+   "text": "It can fly now!",
+   "words": [
+    {
+     "w": "It",
+     "s": 0.3,
+     "e": 0.531
+    },
+    {
+     "w": "can",
+     "s": 0.531,
+     "e": 0.846
+    },
+    {
+     "w": "fly",
+     "s": 0.846,
+     "e": 1.161
+    },
+    {
+     "w": "now!",
+     "s": 1.161,
+     "e": 1.45
+    }
+   ]
+  },
+  "forest-6": {
+   "id": "forest-6",
+   "kind": "line",
+   "file": "audio/forest-6.mp3",
+   "dur": 2.16,
+   "lead": 0.31,
+   "tail": 0.19,
+   "text": "Hooray! We did it!",
+   "words": [
+    {
+     "w": "Hooray!",
+     "s": 0.31,
+     "e": 0.882
+    },
+    {
+     "w": "We",
+     "s": 0.882,
+     "e": 1.351
+    },
+    {
+     "w": "did",
+     "s": 1.351,
+     "e": 1.632
+    },
+    {
+     "w": "it!",
+     "s": 1.632,
+     "e": 1.97
+    }
+   ]
+  },
+  "night-0": {
+   "id": "night-0",
+   "kind": "line",
+   "file": "audio/night-0.mp3",
+   "dur": 1.752,
+   "lead": 0.23,
+   "tail": 0.282,
+   "text": "It is time to sleep.",
+   "words": [
+    {
+     "w": "It",
+     "s": 0.23,
+     "e": 0.421
+    },
+    {
+     "w": "is",
+     "s": 0.421,
+     "e": 0.633
+    },
+    {
+     "w": "time",
+     "s": 0.633,
+     "e": 0.945
+    },
+    {
+     "w": "to",
+     "s": 0.945,
+     "e": 1.157
+    },
+    {
+     "w": "sleep.",
+     "s": 1.157,
+     "e": 1.47
+    }
+   ]
+  },
+  "night-1": {
+   "id": "night-1",
+   "kind": "line",
+   "file": "audio/night-1.mp3",
+   "dur": 1.512,
+   "lead": 0.33,
+   "tail": 0.342,
+   "text": "The moon is up.",
+   "words": [
+    {
+     "w": "The",
+     "s": 0.33,
+     "e": 0.531
+    },
+    {
+     "w": "moon",
+     "s": 0.531,
+     "e": 0.789
+    },
+    {
+     "w": "is",
+     "s": 0.789,
+     "e": 0.995
+    },
+    {
+     "w": "up.",
+     "s": 0.995,
+     "e": 1.17
+    }
+   ]
+  },
+  "night-2": {
+   "id": "night-2",
+   "kind": "line",
+   "file": "audio/night-2.mp3",
+   "dur": 2.208,
+   "lead": 0.23,
+   "tail": 0.158,
+   "text": "The stars are so pretty.",
+   "words": [
+    {
+     "w": "The",
+     "s": 0.23,
+     "e": 0.513
+    },
+    {
+     "w": "stars",
+     "s": 0.513,
+     "e": 1.013
+    },
+    {
+     "w": "are",
+     "s": 1.013,
+     "e": 1.332
+    },
+    {
+     "w": "so",
+     "s": 1.332,
+     "e": 1.666
+    },
+    {
+     "w": "pretty.",
+     "s": 1.666,
+     "e": 2.05
+    }
+   ]
+  },
+  "night-3": {
+   "id": "night-3",
+   "kind": "line",
+   "file": "audio/night-3.mp3",
+   "dur": 2.328,
+   "lead": 0.23,
+   "tail": 0.248,
+   "text": "Good night, little ones.",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.23,
+     "e": 0.538
+    },
+    {
+     "w": "night,",
+     "s": 0.538,
+     "e": 1.001
+    },
+    {
+     "w": "little",
+     "s": 1.001,
+     "e": 1.455
+    },
+    {
+     "w": "ones.",
+     "s": 1.455,
+     "e": 2.08
+    }
+   ]
+  },
+  "night-4": {
+   "id": "night-4",
+   "kind": "line",
+   "file": "audio/night-4.mp3",
+   "dur": 1.8,
+   "lead": 0.23,
+   "tail": 0.21,
+   "text": "Good night, Bolt.",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.23,
+     "e": 0.585
+    },
+    {
+     "w": "night,",
+     "s": 0.585,
+     "e": 1.117
+    },
+    {
+     "w": "Bolt.",
+     "s": 1.117,
+     "e": 1.59
+    }
+   ]
+  },
+  "night-5": {
+   "id": "night-5",
+   "kind": "line",
+   "file": "audio/night-5.mp3",
+   "dur": 2.712,
+   "lead": 0.19,
+   "tail": 0.142,
+   "text": "Sweet dreams, everyone.",
+   "words": [
+    {
+     "w": "Sweet",
+     "s": 0.19,
+     "e": 0.926
+    },
+    {
+     "w": "dreams,",
+     "s": 0.926,
+     "e": 1.823
+    },
+    {
+     "w": "everyone.",
+     "s": 1.823,
+     "e": 2.57
+    }
+   ]
+  },
+  "night-6": {
+   "id": "night-6",
+   "kind": "line",
+   "file": "audio/night-6.mp3",
+   "dur": 1.512,
+   "lead": 0.24,
+   "tail": 0.182,
+   "text": "See you tomorrow!",
+   "words": [
+    {
+     "w": "See",
+     "s": 0.24,
+     "e": 0.556
+    },
+    {
+     "w": "you",
+     "s": 0.556,
+     "e": 0.864
+    },
+    {
+     "w": "tomorrow!",
+     "s": 0.864,
+     "e": 1.33
+    }
+   ]
+  }
+ },
+ "chants": {
+  "garage-c0": {
+   "id": "garage-c0",
+   "kind": "chant",
+   "file": "audio/garage-c0.mp3",
+   "dur": 3.192,
+   "lead": 0.21,
+   "tail": 0.222,
+   "text": "Wake up, wake up, the sun is up.",
+   "words": [
+    {
+     "w": "Wake",
+     "s": 0.21,
+     "e": 0.616
+    },
+    {
+     "w": "up,",
+     "s": 0.616,
+     "e": 0.898
+    },
+    {
+     "w": "wake",
+     "s": 0.898,
+     "e": 1.304
+    },
+    {
+     "w": "up,",
+     "s": 1.304,
+     "e": 1.586
+    },
+    {
+     "w": "the",
+     "s": 1.586,
+     "e": 1.909
+    },
+    {
+     "w": "sun",
+     "s": 1.909,
+     "e": 2.357
+    },
+    {
+     "w": "is",
+     "s": 2.357,
+     "e": 2.688
+    },
+    {
+     "w": "up.",
+     "s": 2.688,
+     "e": 2.97
+    }
+   ]
+  },
+  "garage-c1": {
+   "id": "garage-c1",
+   "kind": "chant",
+   "file": "audio/garage-c1.mp3",
+   "dur": 3.048,
+   "lead": 0.25,
+   "tail": 0.238,
+   "text": "Beep beep beep, let us go go go.",
+   "words": [
+    {
+     "w": "Beep",
+     "s": 0.25,
+     "e": 0.551
+    },
+    {
+     "w": "beep",
+     "s": 0.551,
+     "e": 0.851
+    },
+    {
+     "w": "beep,",
+     "s": 0.851,
+     "e": 1.152
+    },
+    {
+     "w": "let",
+     "s": 1.152,
+     "e": 1.558
+    },
+    {
+     "w": "us",
+     "s": 1.558,
+     "e": 1.908
+    },
+    {
+     "w": "go",
+     "s": 1.908,
+     "e": 2.209
+    },
+    {
+     "w": "go",
+     "s": 2.209,
+     "e": 2.509
+    },
+    {
+     "w": "go.",
+     "s": 2.509,
+     "e": 2.81
+    }
+   ]
+  },
+  "garage-c2": {
+   "id": "garage-c2",
+   "kind": "chant",
+   "file": "audio/garage-c2.mp3",
+   "dur": 3.912,
+   "lead": 0.28,
+   "tail": 0.132,
+   "text": "Transform, transform, wheels to hands.",
+   "words": [
+    {
+     "w": "Transform,",
+     "s": 0.28,
+     "e": 1.135
+    },
+    {
+     "w": "transform,",
+     "s": 1.135,
+     "e": 1.99
+    },
+    {
+     "w": "wheels",
+     "s": 1.99,
+     "e": 2.696
+    },
+    {
+     "w": "to",
+     "s": 2.696,
+     "e": 3.094
+    },
+    {
+     "w": "hands.",
+     "s": 3.094,
+     "e": 3.78
+    }
+   ]
+  },
+  "garage-c3": {
+   "id": "garage-c3",
+   "kind": "chant",
+   "file": "audio/garage-c3.mp3",
+   "dur": 3.528,
+   "lead": 0.22,
+   "tail": 0.278,
+   "text": "Wake up, wake up, a brand new day!",
+   "words": [
+    {
+     "w": "Wake",
+     "s": 0.22,
+     "e": 0.639
+    },
+    {
+     "w": "up,",
+     "s": 0.639,
+     "e": 0.93
+    },
+    {
+     "w": "wake",
+     "s": 0.93,
+     "e": 1.35
+    },
+    {
+     "w": "up,",
+     "s": 1.35,
+     "e": 1.641
+    },
+    {
+     "w": "a",
+     "s": 1.641,
+     "e": 1.983
+    },
+    {
+     "w": "brand",
+     "s": 1.983,
+     "e": 2.497
+    },
+    {
+     "w": "new",
+     "s": 2.497,
+     "e": 2.916
+    },
+    {
+     "w": "day!",
+     "s": 2.916,
+     "e": 3.25
+    }
+   ]
+  },
+  "kitchen-c0": {
+   "id": "kitchen-c0",
+   "kind": "chant",
+   "file": "audio/kitchen-c0.mp3",
+   "dur": 2.592,
+   "lead": 0.27,
+   "tail": 0.132,
+   "text": "Milk and bread, milk and bread.",
+   "words": [
+    {
+     "w": "Milk",
+     "s": 0.27,
+     "e": 0.648
+    },
+    {
+     "w": "and",
+     "s": 0.648,
+     "e": 1.018
+    },
+    {
+     "w": "bread,",
+     "s": 1.018,
+     "e": 1.365
+    },
+    {
+     "w": "milk",
+     "s": 1.365,
+     "e": 1.743
+    },
+    {
+     "w": "and",
+     "s": 1.743,
+     "e": 2.113
+    },
+    {
+     "w": "bread.",
+     "s": 2.113,
+     "e": 2.46
+    }
+   ]
+  },
+  "kitchen-c1": {
+   "id": "kitchen-c1",
+   "kind": "chant",
+   "file": "audio/kitchen-c1.mp3",
+   "dur": 2.448,
+   "lead": 0.25,
+   "tail": 0.208,
+   "text": "Yummy yummy, in my tummy!",
+   "words": [
+    {
+     "w": "Yummy",
+     "s": 0.25,
+     "e": 0.695
+    },
+    {
+     "w": "yummy,",
+     "s": 0.695,
+     "e": 1.14
+    },
+    {
+     "w": "in",
+     "s": 1.14,
+     "e": 1.431
+    },
+    {
+     "w": "my",
+     "s": 1.431,
+     "e": 1.811
+    },
+    {
+     "w": "tummy!",
+     "s": 1.811,
+     "e": 2.24
+    }
+   ]
+  },
+  "kitchen-c2": {
+   "id": "kitchen-c2",
+   "kind": "chant",
+   "file": "audio/kitchen-c2.mp3",
+   "dur": 2.832,
+   "lead": 0.3,
+   "tail": 0.362,
+   "text": "Egg and juice, egg and juice.",
+   "words": [
+    {
+     "w": "Egg",
+     "s": 0.3,
+     "e": 0.59
+    },
+    {
+     "w": "and",
+     "s": 0.59,
+     "e": 0.949
+    },
+    {
+     "w": "juice,",
+     "s": 0.949,
+     "e": 1.385
+    },
+    {
+     "w": "egg",
+     "s": 1.385,
+     "e": 1.675
+    },
+    {
+     "w": "and",
+     "s": 1.675,
+     "e": 2.034
+    },
+    {
+     "w": "juice.",
+     "s": 2.034,
+     "e": 2.47
+    }
+   ]
+  },
+  "kitchen-c3": {
+   "id": "kitchen-c3",
+   "kind": "chant",
+   "file": "audio/kitchen-c3.mp3",
+   "dur": 2.88,
+   "lead": 0.2,
+   "tail": 0.28,
+   "text": "Thank you, thank you, I am full!",
+   "words": [
+    {
+     "w": "Thank",
+     "s": 0.2,
+     "e": 0.514
+    },
+    {
+     "w": "you,",
+     "s": 0.514,
+     "e": 0.86
+    },
+    {
+     "w": "thank",
+     "s": 0.86,
+     "e": 1.174
+    },
+    {
+     "w": "you,",
+     "s": 1.174,
+     "e": 1.521
+    },
+    {
+     "w": "I",
+     "s": 1.521,
+     "e": 1.859
+    },
+    {
+     "w": "am",
+     "s": 1.859,
+     "e": 2.23
+    },
+    {
+     "w": "full!",
+     "s": 2.23,
+     "e": 2.6
+    }
+   ]
+  },
+  "rescue-c0": {
+   "id": "rescue-c0",
+   "kind": "chant",
+   "file": "audio/rescue-c0.mp3",
+   "dur": 2.688,
+   "lead": 0.26,
+   "tail": 0.138,
+   "text": "Pups, pups, we can help.",
+   "words": [
+    {
+     "w": "Pups,",
+     "s": 0.26,
+     "e": 0.743
+    },
+    {
+     "w": "pups,",
+     "s": 0.743,
+     "e": 1.226
+    },
+    {
+     "w": "we",
+     "s": 1.226,
+     "e": 1.673
+    },
+    {
+     "w": "can",
+     "s": 1.673,
+     "e": 2.112
+    },
+    {
+     "w": "help.",
+     "s": 2.112,
+     "e": 2.55
+    }
+   ]
+  },
+  "rescue-c1": {
+   "id": "rescue-c1",
+   "kind": "chant",
+   "file": "audio/rescue-c1.mp3",
+   "dur": 4.008,
+   "lead": 0.27,
+   "tail": 0.278,
+   "text": "Run, run, run, fast and small.",
+   "words": [
+    {
+     "w": "Run,",
+     "s": 0.27,
+     "e": 0.794
+    },
+    {
+     "w": "run,",
+     "s": 0.794,
+     "e": 1.317
+    },
+    {
+     "w": "run,",
+     "s": 1.317,
+     "e": 1.841
+    },
+    {
+     "w": "fast",
+     "s": 1.841,
+     "e": 2.535
+    },
+    {
+     "w": "and",
+     "s": 2.535,
+     "e": 3.07
+    },
+    {
+     "w": "small.",
+     "s": 3.07,
+     "e": 3.73
+    }
+   ]
+  },
+  "rescue-c2": {
+   "id": "rescue-c2",
+   "kind": "chant",
+   "file": "audio/rescue-c2.mp3",
+   "dur": 2.28,
+   "lead": 0.24,
+   "tail": 0.32,
+   "text": "Up and down, in and out.",
+   "words": [
+    {
+     "w": "Up",
+     "s": 0.24,
+     "e": 0.462
+    },
+    {
+     "w": "and",
+     "s": 0.462,
+     "e": 0.77
+    },
+    {
+     "w": "down,",
+     "s": 0.77,
+     "e": 1.129
+    },
+    {
+     "w": "in",
+     "s": 1.129,
+     "e": 1.365
+    },
+    {
+     "w": "and",
+     "s": 1.365,
+     "e": 1.672
+    },
+    {
+     "w": "out.",
+     "s": 1.672,
+     "e": 1.96
+    }
+   ]
+  },
+  "rescue-c3": {
+   "id": "rescue-c3",
+   "kind": "chant",
+   "file": "audio/rescue-c3.mp3",
+   "dur": 3.048,
+   "lead": 0.27,
+   "tail": 0.198,
+   "text": "Pups, pups, hooray hooray!",
+   "words": [
+    {
+     "w": "Pups,",
+     "s": 0.27,
+     "e": 0.876
+    },
+    {
+     "w": "pups,",
+     "s": 0.876,
+     "e": 1.481
+    },
+    {
+     "w": "hooray",
+     "s": 1.481,
+     "e": 2.166
+    },
+    {
+     "w": "hooray!",
+     "s": 2.166,
+     "e": 2.85
+    }
+   ]
+  },
+  "track-c0": {
+   "id": "track-c0",
+   "kind": "chant",
+   "file": "audio/track-c0.mp3",
+   "dur": 3.6,
+   "lead": 0.27,
+   "tail": 0.2,
+   "text": "Zoom, zoom, zoom, here we go.",
+   "words": [
+    {
+     "w": "Zoom,",
+     "s": 0.27,
+     "e": 0.875
+    },
+    {
+     "w": "zoom,",
+     "s": 0.875,
+     "e": 1.481
+    },
+    {
+     "w": "zoom,",
+     "s": 1.481,
+     "e": 2.086
+    },
+    {
+     "w": "here",
+     "s": 2.086,
+     "e": 2.507
+    },
+    {
+     "w": "we",
+     "s": 2.507,
+     "e": 3.02
+    },
+    {
+     "w": "go.",
+     "s": 3.02,
+     "e": 3.4
+    }
+   ]
+  },
+  "track-c1": {
+   "id": "track-c1",
+   "kind": "chant",
+   "file": "audio/track-c1.mp3",
+   "dur": 3.24,
+   "lead": 0.35,
+   "tail": 0.29,
+   "text": "Fast and slow, fast and slow.",
+   "words": [
+    {
+     "w": "Fast",
+     "s": 0.35,
+     "e": 0.828
+    },
+    {
+     "w": "and",
+     "s": 0.828,
+     "e": 1.196
+    },
+    {
+     "w": "slow,",
+     "s": 1.196,
+     "e": 1.65
+    },
+    {
+     "w": "fast",
+     "s": 1.65,
+     "e": 2.128
+    },
+    {
+     "w": "and",
+     "s": 2.128,
+     "e": 2.496
+    },
+    {
+     "w": "slow.",
+     "s": 2.496,
+     "e": 2.95
+    }
+   ]
+  },
+  "track-c2": {
+   "id": "track-c2",
+   "kind": "chant",
+   "file": "audio/track-c2.mp3",
+   "dur": 3.912,
+   "lead": 0.28,
+   "tail": 0.132,
+   "text": "Transform, transform, wheels to hands.",
+   "words": [
+    {
+     "w": "Transform,",
+     "s": 0.28,
+     "e": 1.135
+    },
+    {
+     "w": "transform,",
+     "s": 1.135,
+     "e": 1.99
+    },
+    {
+     "w": "wheels",
+     "s": 1.99,
+     "e": 2.696
+    },
+    {
+     "w": "to",
+     "s": 2.696,
+     "e": 3.094
+    },
+    {
+     "w": "hands.",
+     "s": 3.094,
+     "e": 3.78
+    }
+   ]
+  },
+  "track-c3": {
+   "id": "track-c3",
+   "kind": "chant",
+   "file": "audio/track-c3.mp3",
+   "dur": 4.032,
+   "lead": 0.23,
+   "tail": 0.182,
+   "text": "Zoom, zoom, zoom, we are a team!",
+   "words": [
+    {
+     "w": "Zoom,",
+     "s": 0.23,
+     "e": 0.818
+    },
+    {
+     "w": "zoom,",
+     "s": 0.818,
+     "e": 1.407
+    },
+    {
+     "w": "zoom,",
+     "s": 1.407,
+     "e": 1.995
+    },
+    {
+     "w": "we",
+     "s": 1.995,
+     "e": 2.494
+    },
+    {
+     "w": "are",
+     "s": 2.494,
+     "e": 2.933
+    },
+    {
+     "w": "a",
+     "s": 2.933,
+     "e": 3.331
+    },
+    {
+     "w": "team!",
+     "s": 3.331,
+     "e": 3.85
+    }
+   ]
+  },
+  "forest-c0": {
+   "id": "forest-c0",
+   "kind": "chant",
+   "file": "audio/forest-c0.mp3",
+   "dur": 3.528,
+   "lead": 0.28,
+   "tail": 0.248,
+   "text": "Little bird, little bird, do not cry.",
+   "words": [
+    {
+     "w": "Little",
+     "s": 0.28,
+     "e": 0.729
+    },
+    {
+     "w": "bird,",
+     "s": 0.729,
+     "e": 1.144
+    },
+    {
+     "w": "little",
+     "s": 1.144,
+     "e": 1.594
+    },
+    {
+     "w": "bird,",
+     "s": 1.594,
+     "e": 2.009
+    },
+    {
+     "w": "do",
+     "s": 2.009,
+     "e": 2.322
+    },
+    {
+     "w": "not",
+     "s": 2.322,
+     "e": 2.831
+    },
+    {
+     "w": "cry.",
+     "s": 2.831,
+     "e": 3.28
+    }
+   ]
+  },
+  "forest-c1": {
+   "id": "forest-c1",
+   "kind": "chant",
+   "file": "audio/forest-c1.mp3",
+   "dur": 2.64,
+   "lead": 0.21,
+   "tail": 0.15,
+   "text": "We can help, we can try.",
+   "words": [
+    {
+     "w": "We",
+     "s": 0.21,
+     "e": 0.595
+    },
+    {
+     "w": "can",
+     "s": 0.595,
+     "e": 0.973
+    },
+    {
+     "w": "help,",
+     "s": 0.973,
+     "e": 1.35
+    },
+    {
+     "w": "we",
+     "s": 1.35,
+     "e": 1.735
+    },
+    {
+     "w": "can",
+     "s": 1.735,
+     "e": 2.113
+    },
+    {
+     "w": "try.",
+     "s": 2.113,
+     "e": 2.49
+    }
+   ]
+  },
+  "forest-c2": {
+   "id": "forest-c2",
+   "kind": "chant",
+   "file": "audio/forest-c2.mp3",
+   "dur": 2.64,
+   "lead": 0.27,
+   "tail": 0.16,
+   "text": "Up, up, up to the sky.",
+   "words": [
+    {
+     "w": "Up,",
+     "s": 0.27,
+     "e": 0.582
+    },
+    {
+     "w": "up,",
+     "s": 0.582,
+     "e": 0.894
+    },
+    {
+     "w": "up",
+     "s": 0.894,
+     "e": 1.205
+    },
+    {
+     "w": "to",
+     "s": 1.205,
+     "e": 1.572
+    },
+    {
+     "w": "the",
+     "s": 1.572,
+     "e": 1.93
+    },
+    {
+     "w": "sky.",
+     "s": 1.93,
+     "e": 2.48
+    }
+   ]
+  },
+  "forest-c3": {
+   "id": "forest-c3",
+   "kind": "chant",
+   "file": "audio/forest-c3.mp3",
+   "dur": 3.528,
+   "lead": 0.27,
+   "tail": 0.208,
+   "text": "Fly, fly, fly, goodbye!",
+   "words": [
+    {
+     "w": "Fly,",
+     "s": 0.27,
+     "e": 0.992
+    },
+    {
+     "w": "fly,",
+     "s": 0.992,
+     "e": 1.714
+    },
+    {
+     "w": "fly,",
+     "s": 1.714,
+     "e": 2.436
+    },
+    {
+     "w": "goodbye!",
+     "s": 2.436,
+     "e": 3.32
+    }
+   ]
+  },
+  "night-c0": {
+   "id": "night-c0",
+   "kind": "chant",
+   "file": "audio/night-c0.mp3",
+   "dur": 3.48,
+   "lead": 0.27,
+   "tail": 0.21,
+   "text": "Good night, good night, the moon is bright.",
+   "words": [
+    {
+     "w": "Good",
+     "s": 0.27,
+     "e": 0.573
+    },
+    {
+     "w": "night,",
+     "s": 0.573,
+     "e": 1.026
+    },
+    {
+     "w": "good",
+     "s": 1.026,
+     "e": 1.329
+    },
+    {
+     "w": "night,",
+     "s": 1.329,
+     "e": 1.783
+    },
+    {
+     "w": "the",
+     "s": 1.783,
+     "e": 2.11
+    },
+    {
+     "w": "moon",
+     "s": 2.11,
+     "e": 2.531
+    },
+    {
+     "w": "is",
+     "s": 2.531,
+     "e": 2.867
+    },
+    {
+     "w": "bright.",
+     "s": 2.867,
+     "e": 3.27
+    }
+   ]
+  },
+  "night-c1": {
+   "id": "night-c1",
+   "kind": "chant",
+   "file": "audio/night-c1.mp3",
+   "dur": 2.832,
+   "lead": 0.17,
+   "tail": 0.082,
+   "text": "Sleep so tight, sleep so tight.",
+   "words": [
+    {
+     "w": "Sleep",
+     "s": 0.17,
+     "e": 0.655
+    },
+    {
+     "w": "so",
+     "s": 0.655,
+     "e": 1.033
+    },
+    {
+     "w": "tight,",
+     "s": 1.033,
+     "e": 1.46
+    },
+    {
+     "w": "sleep",
+     "s": 1.46,
+     "e": 1.945
+    },
+    {
+     "w": "so",
+     "s": 1.945,
+     "e": 2.323
+    },
+    {
+     "w": "tight.",
+     "s": 2.323,
+     "e": 2.75
+    }
+   ]
+  },
+  "night-c2": {
+   "id": "night-c2",
+   "kind": "chant",
+   "file": "audio/night-c2.mp3",
+   "dur": 2.808,
+   "lead": 0.21,
+   "tail": 0.228,
+   "text": "Close your eyes, close your eyes.",
+   "words": [
+    {
+     "w": "Close",
+     "s": 0.21,
+     "e": 0.627
+    },
+    {
+     "w": "your",
+     "s": 0.627,
+     "e": 0.97
+    },
+    {
+     "w": "eyes,",
+     "s": 0.97,
+     "e": 1.395
+    },
+    {
+     "w": "close",
+     "s": 1.395,
+     "e": 1.812
+    },
+    {
+     "w": "your",
+     "s": 1.812,
+     "e": 2.155
+    },
+    {
+     "w": "eyes.",
+     "s": 2.155,
+     "e": 2.58
+    }
+   ]
+  },
+  "night-c3": {
+   "id": "night-c3",
+   "kind": "chant",
+   "file": "audio/night-c3.mp3",
+   "dur": 3.84,
+   "lead": 0.21,
+   "tail": 0.21,
+   "text": "Sweet dreams, sweet dreams, till sunrise!",
+   "words": [
+    {
+     "w": "Sweet",
+     "s": 0.21,
+     "e": 0.735
+    },
+    {
+     "w": "dreams,",
+     "s": 0.735,
+     "e": 1.375
+    },
+    {
+     "w": "sweet",
+     "s": 1.375,
+     "e": 1.899
+    },
+    {
+     "w": "dreams,",
+     "s": 1.899,
+     "e": 2.539
+    },
+    {
+     "w": "till",
+     "s": 2.539,
+     "e": 2.892
+    },
+    {
+     "w": "sunrise!",
+     "s": 2.892,
+     "e": 3.63
+    }
+   ]
+  }
+ },
+ "totalBytes": 1324
+}

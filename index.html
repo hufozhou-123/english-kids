@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>小小英语岛 · 6 个场景的亲子英语启蒙</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no,email=no,address=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="英语岛">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF7EC">
+<meta name="description" content="6 个生活场景的英文对话插画轮播，语音与插画同步、逐词高亮，每章一首韵律儿歌，手机点开就能学。">
+<meta name="keywords" content="英语启蒙,儿童英语,亲子英语,英文儿歌,英语对话">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小小英语岛">
+<meta property="og:title" content="小小英语岛 · 6 个场景的亲子英语启蒙">
+<meta property="og:description" content="分场景动漫英语对话轮播 + 逐词高亮跟读 + 每章一首韵律儿歌，点开就能学。">
+<meta property="og:url" content="https://hufozhou-123.github.io/english-kids/">
+<meta property="og:image" content="https://hufozhou-123.github.io/english-kids/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:type" content="image/png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="小小英语岛 · 6 个场景的亲子英语启蒙">
+<meta name="twitter:description" content="分场景动漫英语对话轮播 + 逐词高亮跟读 + 每章一首韵律儿歌。">
+<meta name="twitter:image" content="https://hufozhou-123.github.io/english-kids/share.png">
+<meta itemprop="name" content="小小英语岛">
+<meta itemprop="description" content="6 个生活场景的英文对话插画轮播，语音与插画同步。">
+<meta itemprop="image" content="https://hufozhou-123.github.io/english-kids/share.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ 首页 ============ -->
+  <section class="screen active" id="home">
+    <div class="topbar">
+      <div class="greet">今天也要开口说英语哦<b id="greetName">Hi，小宝贝</b></div>
+      <div class="streak">🔥 <b id="streakNum">0</b> 天</div>
+    </div>
+    <div class="scroll">
+      <div class="hero">
+        <div class="hero-t">今日任务 <span id="taskCount">0/3</span></div>
+        <div class="tasks">
+          <div class="task" data-task="listen"><span class="ic">🎧</span>听一个场景</div>
+          <div class="task" data-task="read"><span class="ic">🗣️</span>跟读一句话</div>
+          <div class="task" data-task="chant"><span class="ic">🎵</span>唱一首儿歌</div>
+        </div>
+        <button class="btn-main" id="startToday">开始今天的学习</button>
+      </div>
+
+      <div class="sec-title">选一个场景 <small id="chapSum"></small></div>
+      <div class="grid" id="chapGrid"></div>
+
+      <div class="sec-title" style="margin-top:14px">家长看这里 <small>建议每次 10 分钟，别超过 15 分钟</small></div>
+      <div class="set-group">
+        <div class="set-row" id="tipRow">
+          <div class="lbl">今日小贴士<small id="tipText">先听后读：同一句话听 3 遍，再跟着读 1 遍，最后点单词听发音。</small></div>
+        </div>
+      </div>
+      <div style="height:8px"></div>
+    </div>
+  </section>
+
+  <!-- ============ 对话学习页 ============ -->
+  <section class="screen" id="learn">
+    <div class="learn-top">
+      <button class="icon-btn" id="learnBack">‹</button>
+      <div class="learn-title">
+        <div class="en" id="learnEn">Good Morning</div>
+        <div class="cn" id="learnCn">早安起床</div>
+      </div>
+      <div class="pills" id="pills"></div>
+    </div>
+    <div class="scroll" id="learnScroll">
+      <div class="stage-wrap">
+        <div class="stage" id="stage" data-fx="none">
+          <div id="sceneHost" style="position:absolute;inset:0"></div>
+          <div class="fx-layer" id="fxLayer"></div>
+        </div>
+      </div>
+
+      <div class="bubble-wrap">
+        <div class="bubble" id="bubble">
+          <span class="who" id="who">妈妈</span>
+          <div class="en-line en-font" id="enLine"></div>
+          <div class="cn-line" id="cnLine"></div>
+        </div>
+      </div>
+
+      <div class="ctrl">
+        <button class="round" id="btnPrev" title="上一句">‹</button>
+        <button class="round play" id="btnPlay">▶</button>
+        <button class="round" id="btnNext" title="下一句">›</button>
+        <button class="round" id="btnRepeat" title="再听一遍">↻</button>
+      </div>
+
+      <div class="row2">
+        <button class="chip on" id="chipCn">中文字幕</button>
+        <button class="chip" id="chipSlow">慢速 0.8×</button>
+        <button class="chip on" id="chipAuto">自动连播</button>
+      </div>
+
+      <div class="learn-foot">
+        <button class="btn-main" id="btnReadDone" style="background:linear-gradient(135deg,#6FD3C0,#38B2AC);box-shadow:0 6px 16px rgba(56,178,172,.35)">我读完了 ✓</button>
+        <button class="btn-main" id="btnToChant" style="background:linear-gradient(135deg,#B79CFF,#8B6CFF);box-shadow:0 6px 16px rgba(139,108,255,.35)">本章儿歌 🎵</button>
+      </div>
+      <div class="tips">
+        <div class="tip"><span class="ico">👆</span><span>点句子里的任意<b>单词</b>，单独听这个词的发音</span></div>
+        <div class="tip"><span class="ico">↻</span><span>没听清就点 <b>↻</b> 重复这一句，点 ‹ › 换句子</span></div>
+        <div class="tip"><span class="ico">🎵</span><span>7 句都读完了，去唱 <b>本章儿歌</b>，节奏更好记</span></div>
+      </div>
+      <div style="height:16px"></div>
+    </div>
+  </section>
+
+  <!-- ============ 儿歌页 ============ -->
+  <section class="screen" id="chant">
+    <div class="learn-top">
+      <button class="icon-btn" id="chantBack">‹</button>
+      <div class="learn-title">
+        <div class="en" id="chantEn">Good Morning Chant</div>
+        <div class="cn" id="chantCn">早安歌谣</div>
+      </div>
+      <button class="icon-btn" id="chantMusic" title="伴奏">🎹</button>
+    </div>
+    <div class="scroll">
+      <div class="chant-hero">
+        <div class="notes" aria-hidden="true">
+          <svg viewBox="0 0 84 76" class="note-art">
+            <g transform="translate(46 40)">
+              <circle cx="0" cy="14" r="13" fill="#8F7BE8"/>
+              <rect x="10" y="-30" width="6" height="46" rx="3" fill="#8F7BE8"/>
+              <path d="M16,-30 q16,4 12,16 q-3,-9 -12,-10 Z" fill="#A99CF0"/>
+              <circle cx="-4" cy="11" r="2.4" fill="#fff"/>
+              <circle cx="5" cy="11" r="2.4" fill="#fff"/>
+              <circle cx="-4" cy="10.2" r="1.1" fill="#3B2B24"/>
+              <circle cx="5" cy="10.2" r="1.1" fill="#3B2B24"/>
+              <path d="M-4,17 q4,3.4 8,0" stroke="#5F4DB2" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+              <ellipse cx="-8.4" cy="14.4" rx="2.6" ry="1.7" fill="#FFB0C8" opacity=".9"/>
+              <ellipse cx="9.4" cy="14.4" rx="2.6" ry="1.7" fill="#FFB0C8" opacity=".9"/>
+            </g>
+            <path d="M18,14 q6,-6 12,0" stroke="#C9BEF7" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M8,26 q5,-5 10,0" stroke="#E0D8FB" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <circle cx="70" cy="10" r="3.4" fill="#FFD874"/>
+            <circle cx="14" cy="52" r="2.6" fill="#FFD874"/>
+          </svg>
+        </div>
+        <div class="t en-font">唱一唱 · 拍手打节奏</div>
+        <div class="s">跟着节奏一句一句念，念顺了再跟着唱。慢一点也没关系～</div>
+      </div>
+      <div class="lyrics" id="lyrics"></div>
+      <div class="ctrl" style="margin-top:6px">
+        <button class="round" id="chantPrev">‹</button>
+        <button class="round play" id="chantPlay">▶</button>
+        <button class="round" id="chantNext">›</button>
+        <button class="round" id="chantAll" title="整首连唱">🔁</button>
+      </div>
+      <div class="learn-foot" style="padding-top:14px">
+        <button class="btn-main" id="chantDone">唱完了，打卡 ✓</button>
+      </div>
+      <div style="height:16px"></div>
+    </div>
+  </section>
+
+  <!-- ============ 单词卡 ============ -->
+  <section class="screen" id="words">
+    <div class="topbar">
+      <div class="greet">点单词听发音 · 每个词都来自场景对话<b>单词卡</b></div>
+      <div class="streak">🃏 <b id="wordCount">24</b> 张</div>
+    </div>
+    <div class="scroll">
+      <div id="wordList"></div>
+      <div style="height:10px"></div>
+    </div>
+  </section>
+
+  <!-- ============ 家长设置 ============ -->
+  <section class="screen" id="parent">
+    <div class="topbar">
+      <div class="greet">给爸爸妈妈的小工具<b>家长设置</b></div>
+      <div class="streak">🔥 <b id="streakNum2">0</b> 天</div>
+    </div>
+    <div class="scroll">
+      <div class="sec-title">播放</div>
+      <div class="set-group">
+        <div class="set-row">
+          <div class="lbl">语速<small>刚开始可以慢一点，读顺了再调回正常</small></div>
+          <div class="seg" id="segSpeed">
+            <button data-v="0.8">慢</button><button data-v="1" class="on">正常</button><button data-v="1.2">快</button>
+          </div>
+        </div>
+        <div class="set-row">
+          <div class="lbl">中文字幕<small>建议先关掉字幕听 2 遍，再打开看意思</small></div>
+          <div class="switch on" id="swCn"><i></i></div>
+        </div>
+        <div class="set-row">
+          <div class="lbl">自动连播<small>一句播完自动接下一句</small></div>
+          <div class="switch on" id="swAuto"><i></i></div>
+        </div>
+        <div class="set-row">
+          <div class="lbl">儿歌伴奏<small>用轻音乐打拍子，帮助孩子跟节奏</small></div>
+          <div class="switch on" id="swMusic"><i></i></div>
+        </div>
+      </div>
+
+      <div class="sec-title">学习记录</div>
+      <div class="set-group">
+        <div class="set-row"><div class="lbl">已学场景<small id="stChap">0 / 6 个场景</small></div><b id="stChapN">0</b></div>
+        <div class="set-row"><div class="lbl">累计听读<small>句子播放次数</small></div><b id="stLines">0</b></div>
+        <div class="set-row"><div class="lbl">儿歌打卡<small>唱完一首计一次</small></div><b id="stChant">0</b></div>
+        <div class="set-row"><div class="lbl">连续学习<small>每天完成任意一项就续上</small></div><b id="stStreak">0</b></div>
+      </div>
+
+      <div class="sec-title">其他</div>
+      <div class="set-group">
+        <div class="set-row" id="rowReset"><div class="lbl">清空学习记录<small>只清进度和统计，不动设置</small></div><span style="color:#E86A3A;font-weight:700;font-size:13px">清空</span></div>
+        <div class="set-row" id="rowAbout"><div class="lbl">关于这个小应用<small>离线可用 · 无广告 · 不收集任何数据</small></div><span style="color:#B9A697">›</span></div>
+      </div>
+      <div style="height:20px"></div>
+    </div>
+  </section>
+
+  <!-- ============ 底部导航 ============ -->
+  <nav class="tabbar" id="tabbar">
+    <button class="on" data-tab="home"><span class="tic">🏝️</span>学习</button>
+    <button data-tab="words"><span class="tic">🃏</span>单词卡</button>
+    <button data-tab="parent"><span class="tic">⚙️</span>家长</button>
+  </nav>
+</div>
+
+<audio id="player" preload="auto" playsinline webkit-playsinline x5-playsinline></audio>
+<div class="toast" id="toast"></div>
+
+<div class="splash" id="splash">
+  <div class="box">
+    <svg class="splash-art" viewBox="0 0 300 200" aria-hidden="true">
+      <defs>
+        <linearGradient id="spSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#CFEDFF"/><stop offset="1" stop-color="#FFF3E2"/>
+        </linearGradient>
+        <linearGradient id="spSea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#8FDCE8"/><stop offset="1" stop-color="#4FB3CF"/>
+        </linearGradient>
+        <clipPath id="spClip"><circle cx="150" cy="100" r="92"/></clipPath>
+      </defs>
+      <circle cx="150" cy="100" r="92" fill="url(#spSky)"/>
+      <g clip-path="url(#spClip)">
+        <circle cx="198" cy="56" r="17" fill="#FFC94A"/>
+        <circle cx="198" cy="56" r="24" fill="#FFC94A" opacity=".22"/>
+        <path d="M58 140 Q150 110 242 140 L242 200 L58 200 Z" fill="#9CE3B8"/>
+        <path d="M58 160 Q150 138 242 160 L242 200 L58 200 Z" fill="url(#spSea)"/>
+        <g transform="translate(104 92)">
+        <path d="M0,44 C0,26 16,18 26,18 C36,18 52,26 52,44 L52,60 L0,60 Z" fill="#FF8A5B"/>
+        <circle cx="26" cy="4" r="21" fill="#FFE2C8"/>
+        <path d="M5,4 A21,21 0 0 1 47,4 C45,-3 36,-8 26,-8 C16,-8 7,-3 5,4 Z" fill="#4A3628"/>
+        <circle cx="8" cy="-8" r="7" fill="#4A3628"/>
+        <circle cx="44" cy="-8" r="7" fill="#4A3628"/>
+        <circle cx="19" cy="6" r="3.1" fill="#3B2B24"/>
+        <circle cx="33" cy="6" r="3.1" fill="#3B2B24"/>
+        <circle cx="20" cy="4.8" r="1.2" fill="#fff"/>
+        <circle cx="34" cy="4.8" r="1.2" fill="#fff"/>
+        <path d="M22,13 q4 4 8 0" stroke="#8A5344" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="15" cy="11" rx="3" ry="2" fill="#FFA9A0" opacity=".6"/>
+        <ellipse cx="37" cy="11" rx="3" ry="2" fill="#FFA9A0" opacity=".6"/>
+        <path d="M52,26 q14,-2 18,-12" stroke="#FFE2C8" stroke-width="7" fill="none" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(206 104)" opacity=".95">
+          <path d="M0,40 L0,-4" stroke="#8A6A4F" stroke-width="5" stroke-linecap="round"/>
+          <path d="M-2,-6 C-15,-15 -24,-6 -19,4 C-11,2 -5,0 -2,-6 Z" fill="#5FBF8C"/>
+          <path d="M2,-6 C15,-17 26,-8 21,2 C13,0 6,-2 2,-6 Z" fill="#7FD6A2"/>
+          <path d="M-1,-12 C-9,-21 -2,-30 7,-25 C7,-17 3,-14 -1,-12 Z" fill="#4EAF7C"/>
+        </g>
+      </g>
+      <circle cx="150" cy="100" r="92" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+    </svg>
+    <div class="t">小小英语岛</div>
+    <div class="s">6 个生活场景 · 66 段对话与儿歌</div>
+    <div class="bar"><i></i></div>
+    <button class="go" id="splashGo">开始学习</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="scenes.js"></script>
+<script src="audio/manifest.js" onerror="window.__noManifest=1"></script>
+<script src="app.js"></script>
+</body>
+</html>
